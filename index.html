@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170b28">
+  <title>For Madam Ji — Happy New Year 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div id="intro" class="intro-screen">
+    <div class="intro-card">
+      <div class="intro-stars">✦ ✧ ✦</div>
+      <div class="big-gift" aria-hidden="true">🎁</div>
+      <p class="eyebrow">A LITTLE SURPRISE MADE JUST FOR</p>
+      <h1>Madam Ji <span class="pink">♡</span></h1>
+      <p class="intro-copy">A new year, a few memories, and a little note from the heart.</p>
+      <button class="btn btn-main" id="startBtn">Open Your Surprise <span>✧</span></button>
+      <p class="tiny-note">Turn your sound on if you like, then tap to begin.</p>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">♡ For Madam Ji</a>
+    <button class="sound-toggle" id="soundToggle" aria-pressed="false">♫ Sound: Off</button>
+  </header>
+
+  <main>
+    <section class="hero section-card" id="home">
+      <div class="eyebrow">A BRAND NEW CHAPTER</div>
+      <p class="hero-kicker">✨ Wishing you the sweetest year ✨</p>
+      <h2>Happy New Year<br><span class="gold">Madam Ji!</span></h2>
+      <div class="year">2027</div>
+      <p class="hero-copy">May this year bring you peaceful days, lovely surprises, good health, and countless reasons to smile.</p>
+      <button class="btn btn-main" id="fireworksBtn">Make the sky sparkle 🎆</button>
+      <div class="scroll-hint">SCROLL TO FIND YOUR SURPRISES <span>↓</span></div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE MOMENTS, BIG SMILES</p>
+        <h2>Our Memory <span class="pink">Gallery</span> 📸</h2>
+        <p>Six little snapshots gathered in one place.</p>
+      </div>
+      <div class="gallery" id="gallery">
+        <figure class="photo-card"><button class="photo-open" data-photo="images/photo1.jpg" data-caption="A lovely portrait 🌷"><img src="images/photo1.jpg" alt="Photo memory one"><span>A lovely portrait 🌷</span></button></figure>
+        <figure class="photo-card"><button class="photo-open" data-photo="images/photo2.jpg" data-caption="A golden-hour memory 🌅"><img src="images/photo2.jpg" alt="Couple sunset memory"><span>A golden-hour memory 🌅</span></button></figure>
+        <figure class="photo-card"><button class="photo-open" data-photo="images/photo3.jpg" data-caption="A sweet little moment 🫶"><img src="images/photo3.jpg" alt="Couple mirror memory"><span>A sweet little moment 🫶</span></button></figure>
+        <figure class="photo-card"><button class="photo-open" data-photo="images/photo4.jpg" data-caption="A rose and a smile 🌹"><img src="images/photo4.jpg" alt="Photo memory four"><span>A rose and a smile 🌹</span></button></figure>
+        <figure class="photo-card"><button class="photo-open" data-photo="images/photo5.jpg" data-caption="A candid moment ✨"><img src="images/photo5.jpg" alt="Photo memory five"><span>A candid moment ✨</span></button></figure>
+        <figure class="photo-card"><button class="photo-open" data-photo="images/photo6.jpg" data-caption="A cute filter memory 💗"><img src="images/photo6.jpg" alt="Photo memory six"><span>A cute filter memory 💗</span></button></figure>
+      </div>
+      <p class="gallery-tip">Tap any photo to see it bigger.</p>
+    </section>
+
+    <section class="section-card letter-section">
+      <p class="eyebrow">A NOTE FROM THE HEART</p>
+      <h2>A Letter For <span class="gold">You</span> 💌</h2>
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope"><div class="envelope-flap"></div><div class="envelope-heart">♥</div></div>
+      </div>
+      <p class="muted">There are a few words waiting inside this envelope.</p>
+      <button class="btn btn-main" id="letterBtn">Open my letter 💗</button>
+      <article class="letter-paper" id="letterPaper" aria-hidden="true">
+        <p class="letter-date">A little note for the new year</p>
+        <h3>Dear Madam Ji,</h3>
+        <p>Happy New Year! ❤️</p>
+        <p>I hope 2027 brings you calm mornings, happy surprises, good health, and success in everything you work towards. May you always have people around you who respect you, support you, and make you smile.</p>
+        <p>Thank you for being part of so many lovely memories. Let's leave the little misunderstandings behind, keep talking kindly, and make more beautiful memories in the year ahead.</p>
+        <p>Please take care of yourself, keep smiling, and never forget how special your happiness is.</p>
+        <p class="letter-sign">With lots of good wishes,<br><strong>Someone wishing you the best ✨</strong></p>
+      </article>
+    </section>
+
+    <section class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE BOTTLE OF HAPPINESS</p>
+        <h2>Wishes <span class="pink">Jar</span> 🫙</h2>
+        <p>Tap the jar to pick a fresh wish.</p>
+      </div>
+      <button class="wish-jar" id="wishBtn" aria-label="Pick a wish">🫙<span>Tap me!</span></button>
+      <div class="wish-result" id="wishResult">Your next little wish is waiting…</div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">PICK A LITTLE SURPRISE</p>
+        <h2>Mystery <span class="gold">Gifts</span> 🎀</h2>
+        <p>Choose any gift box. Each one hides a different message.</p>
+      </div>
+      <div class="gift-grid">
+        <button class="gift-box" data-gift="May your days be full of laughter and your nights full of peace. 🌙"><span>🎁</span><small>Gift 01</small></button>
+        <button class="gift-box" data-gift="May every effort you make bring you closer to your dreams. ⭐"><span>🎀</span><small>Gift 02</small></button>
+        <button class="gift-box" data-gift="May you always find a reason to smile, even on ordinary days. 🌷"><span>💝</span><small>Gift 03</small></button>
+      </div>
+      <div class="gift-result" id="giftResult" aria-live="polite">Your surprise will appear here…</div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">A TINY FUN CORNER</p>
+        <h2>One Cute <span class="pink">Question</span> 😊</h2>
+      </div>
+      <p class="quiz-question">What should 2027 have more of?</p>
+      <div class="quiz-options">
+        <button class="quiz-option">More smiles 😄</button>
+        <button class="quiz-option">More adventures 🌈</button>
+        <button class="quiz-option">More peaceful days 🌙</button>
+      </div>
+      <p class="quiz-result" id="quizResult" aria-live="polite"></p>
+    </section>
+
+    <section class="final-card section-card">
+      <div class="final-sparkles">✧ ✨ ✧</div>
+      <h2>One Last <span class="gold">Surprise</span></h2>
+      <p>Ready for a little sky full of sparkle?</p>
+      <button class="btn btn-main" id="finalBtn">Send my final wishes 🎇</button>
+      <p class="final-message" id="finalMessage"></p>
+      <div class="final-hearts">♡ ♡ ♡</div>
+    </section>
+    <footer>Made with warm wishes for a beautiful 2027 · 💗</footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Enlarged memory">
+    <p id="lightboxCaption"></p>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
